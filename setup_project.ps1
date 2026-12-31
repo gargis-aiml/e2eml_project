@@ -323,8 +323,6 @@ foreach ($name in $notebookTitles) {
         Set-Content -Path $path -Value $notebook -Encoding UTF8
     }
 }
-
-# 8. README
 # 8. README
 if (-not (Test-Path "README.md")) {
 
